@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.5.0",
-  "notes": "الإصدار 1.5.0: نسخة الإدارة «كاش ستور الإدارة» كتطبيق منفصل (كلمة سر، توليد أكواد التفعيل، سجل الأكواد مع Excel، دفتر العملاء وشهادة الحالة) + زر «حفظ على Google Drive» في تطبيق المستخدم وإخفاء النسخ السحابي.",
-  "apk": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.0/CashStore.apk",
-  "windows": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.0/CashStore-Setup-1.5.0.exe"
+  "version": "1.5.2",
+  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.5.2",
+  "notes": "الإصدار 1.5.2: الفاتورة بنمط 4 أعمدة (الصنف | العدد | سعر الوحدة | الإجمالي للسطر) في الطباعة الحرارية وPDF/شاشة الفاتورة والمشاركة + إضافة «ربط الموبايل» إلى الشريط الجانبي في ويندوز (1.5.1).",
+  "apk": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.2/CashStore.apk",
+  "windows": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.2/CashStore-Setup-1.5.2.exe"
 }
