@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/omarhowari/cash-store-downloads/releases/latest",
-  "notes": "أحدث إصدار منشور على صفحة الإصدارات. عند نشر إصدار جديد حدّث هذا الملف (version و notes) بعد نشر الـ Release."
+  "version": "1.2.0",
+  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.2.0",
+  "notes": "الإصدار 1.2.0: تفعيل مدى الحياة، حماية موقّعة لحالة التفعيل، إعداد النسخ السحابي من داخل التطبيق، معلومات الدعم والتواصل عبر واتساب، تحذير الخسارة والمنتجات المشابهة، وفحص التحديثات تلقائياً."
 }
