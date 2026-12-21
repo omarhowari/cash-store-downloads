@@ -1,7 +1,7 @@
 {
-  "version": "1.5.2",
-  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.5.2",
-  "notes": "الإصدار 1.5.2: الفاتورة بنمط 4 أعمدة (الصنف | العدد | سعر الوحدة | الإجمالي للسطر) في الطباعة الحرارية وPDF/شاشة الفاتورة والمشاركة + إضافة «ربط الموبايل» إلى الشريط الجانبي في ويندوز (1.5.1).",
-  "apk": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.2/CashStore.apk",
-  "windows": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.2/CashStore-Setup-1.5.2.exe"
+  "version": "1.5.3",
+  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.5.3",
+  "notes": "الإصدار 1.5.3: كل مسح يضيف الصنف فوراً إلى فاتورة حيّة ظاهرة على الشاشة (ويندوز والموبايل)، وتكرار نفس الصنف يدمج الكمية في نفس السطر مع تحديث الإجمالي، مع مسح مستمر بالكاميرا يعرض الفاتورة أثناء المسح.",
+  "apk": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.3/CashStore.apk",
+  "windows": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.3/CashStore-Setup-1.5.3.exe"
 }
