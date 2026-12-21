@@ -1,5 +1,7 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.2.0",
-  "notes": "الإصدار 1.2.0: تفعيل مدى الحياة، حماية موقّعة لحالة التفعيل، إعداد النسخ السحابي من داخل التطبيق، معلومات الدعم والتواصل عبر واتساب، تحذير الخسارة والمنتجات المشابهة، فحص التحديثات تلقائياً، نسخة أندرويد موقّعة رسمياً ومثبّت ويندوز."
+  "version": "1.3.0",
+  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.3.0",
+  "notes": "الإصدار 1.3.0: تحديث ذاتي من داخل التطبيق — زر «تحديث الآن» يحمّل الإصدار الجديد مع تقدّم التحميل وإلغاء وإعادة محاولة، ثم يفتح مثبّت الحزمة على أندرويد (مع توجيهك لتفعيل إذن تثبيت التطبيقات غير المعروفة) أو يشغّل مثبّت ويندوز تلقائياً.",
+  "apk": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.3.0/CashStore.apk",
+  "windows": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.3.0/CashStore-Setup-1.3.0.exe"
 }
