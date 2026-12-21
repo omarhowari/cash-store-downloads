@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.4.0",
-  "notes": "الإصدار 1.4.0: قالب Excel للنسخ الاحتياطي (تصدير قالب فارغ وتصدير البيانات الحالية واستيراد Excel/CSV مع معاينة وخيارات المكرر) + ربط الموبايل بالويندوز عبر رمز QR ومزامنة البيانات على نفس شبكة الواي فاي.",
-  "apk": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.4.0/CashStore.apk",
-  "windows": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.4.0/CashStore-Setup-1.4.0.exe"
+  "version": "1.5.0",
+  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.5.0",
+  "notes": "الإصدار 1.5.0: نسخة الإدارة «كاش ستور الإدارة» كتطبيق منفصل (كلمة سر، توليد أكواد التفعيل، سجل الأكواد مع Excel، دفتر العملاء وشهادة الحالة) + زر «حفظ على Google Drive» في تطبيق المستخدم وإخفاء النسخ السحابي.",
+  "apk": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.0/CashStore.apk",
+  "windows": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.0/CashStore-Setup-1.5.0.exe"
 }
