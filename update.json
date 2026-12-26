@@ -1,7 +1,7 @@
 {
-  "version": "1.5.3",
-  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.5.3",
-  "notes": "الإصدار 1.5.3: كل مسح يضيف الصنف فوراً إلى فاتورة حيّة ظاهرة على الشاشة (ويندوز والموبايل)، وتكرار نفس الصنف يدمج الكمية في نفس السطر مع تحديث الإجمالي، مع مسح مستمر بالكاميرا يعرض الفاتورة أثناء المسح.",
-  "apk": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.3/CashStore.apk",
-  "windows": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.3/CashStore-Setup-1.5.3.exe"
+  "version": "1.5.4",
+  "url": "https://github.com/omarhowari/cash-store-downloads/releases/tag/v1.5.4",
+  "notes": "الإصدار 1.5.4: عند مسح باركود لصنف غير موجود في المخزن يظهر تنبيه «الصنف غير موجود في المخزن» مع زر «إضافة صنف جديد» يفتح شاشة المنتج بالباركود جاهزاً (في البيع المباشر والكاميرا وقارئ USB).",
+  "apk": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.4/CashStore.apk",
+  "windows": "https://github.com/omarhowari/cash-store-downloads/releases/download/v1.5.4/CashStore-Setup-1.5.4.exe"
 }
